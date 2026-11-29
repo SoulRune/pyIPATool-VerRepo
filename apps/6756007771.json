@@ -2,14 +2,14 @@
  "appId": 6756007771,
  "arcade": true,
  "bundleId": "pl.idreams.cotd.plus",
- "latestExternalVersionId": "893145226",
+ "latestExternalVersionId": "895739685",
  "name": "Creatures of the Deep+",
  "schema": 1,
  "store": {
   "date": "2026-11-26T18:04:03Z",
   "version": "1.10"
  },
- "updatedAt": "2026-11-27T10:49:50Z",
+ "updatedAt": "2026-11-29T06:41:38Z",
  "versions": {
   "880270334": {
    "ageRating": "4+",
@@ -210,6 +210,7 @@
    "releaseDateDisplay": "Unknown (2026-07-02)",
    "size": 288769259,
    "status": "ok",
+   "storeLabel": "1.10",
    "version": "1.10"
   }
  }
