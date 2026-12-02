@@ -2,14 +2,14 @@
  "appId": 6752314651,
  "arcade": true,
  "bundleId": "com.tapblaze.pizzabusinessplus",
- "latestExternalVersionId": "893483229",
+ "latestExternalVersionId": "895779726",
  "name": "Good Pizza, Great Pizza+",
  "schema": 1,
  "store": {
-  "date": "2026-11-20T21:04:45Z",
-  "version": "5.61.2"
+  "date": "2026-12-01T17:22:35Z",
+  "version": "5.61.3"
  },
- "updatedAt": "2026-11-27T10:50:21Z",
+ "updatedAt": "2026-12-02T15:27:41Z",
  "versions": {
   "877985306": {
    "ageRating": "4+",
@@ -419,6 +419,24 @@
    "status": "ok",
    "storeLabel": "5.61.2",
    "version": "5.61.2"
+  },
+  "895779726": {
+   "ageRating": "4+",
+   "artist": "TAPBLAZE",
+   "build": "304",
+   "checkedAt": "2026-12-02T15:27:41Z",
+   "copyright": "© TapBlaze",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "15.0",
+   "minimumOsName": "iOS",
+   "releaseDate": "2026-12-01T00:00:00",
+   "releaseDateDisplay": "2026-12-01",
+   "size": 391698896,
+   "status": "ok",
+   "storeLabel": "5.61.3",
+   "version": "5.61.4"
   }
  }
 }
