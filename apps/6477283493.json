@@ -2,14 +2,14 @@
  "appId": 6477283493,
  "arcade": true,
  "bundleId": "com.iphonesoft3g.texaspokerplus",
- "latestExternalVersionId": "889993310",
+ "latestExternalVersionId": "896003532",
  "name": "Texas Hold'em Poker: Pokerist+",
  "schema": 1,
  "store": {
-  "date": "2026-11-04T22:49:28Z",
-  "version": "75.29.0"
+  "date": "2026-12-02T08:39:03Z",
+  "version": "76.25.0"
  },
- "updatedAt": "2026-11-27T10:52:37Z",
+ "updatedAt": "2026-12-02T16:24:32Z",
  "versions": {
   "863361277": {
    "ageRating": "18+",
@@ -198,6 +198,24 @@
    "status": "ok",
    "storeLabel": "75.29.0",
    "version": "75.29.0"
+  },
+  "896003532": {
+   "ageRating": "18+",
+   "artist": "KamaGames",
+   "build": "76.25.0",
+   "checkedAt": "2026-12-02T16:24:32Z",
+   "copyright": "© 2021 KamaGames",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "15.0",
+   "minimumOsName": "iOS",
+   "releaseDate": "2026-12-02T00:00:00",
+   "releaseDateDisplay": "2026-12-02",
+   "size": 489519257,
+   "status": "ok",
+   "storeLabel": "76.25.0",
+   "version": "76.25.0"
   }
  }
 }
