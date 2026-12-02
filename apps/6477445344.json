@@ -2,14 +2,14 @@
  "appId": 6477445344,
  "arcade": true,
  "bundleId": "com.futurlab.pwsmobile",
- "latestExternalVersionId": "891926635",
+ "latestExternalVersionId": "894969642",
  "name": "PowerWash Simulator",
  "schema": 1,
  "store": {
-  "date": "2026-10-28T22:23:27Z",
-  "version": "1.5.0"
+  "date": "2026-11-30T23:13:04Z",
+  "version": "1.6.0"
  },
- "updatedAt": "2026-11-27T10:48:26Z",
+ "updatedAt": "2026-12-02T15:28:22Z",
  "versions": {
   "863444932": {
    "ageRating": "4+",
@@ -164,6 +164,24 @@
    "status": "ok",
    "storeLabel": "1.5.0",
    "version": "1.5.0"
+  },
+  "894969642": {
+   "ageRating": "4+",
+   "artist": "FuturLab",
+   "build": "76",
+   "checkedAt": "2026-12-02T15:28:22Z",
+   "copyright": "© 2026 FuturLab Limited. All rights reserved.",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "15.0",
+   "minimumOsName": "iOS",
+   "releaseDate": "2026-11-30T00:00:00",
+   "releaseDateDisplay": "2026-11-30",
+   "size": 1726678723,
+   "status": "ok",
+   "storeLabel": "1.6.0",
+   "version": "1.6.0"
   }
  }
 }
