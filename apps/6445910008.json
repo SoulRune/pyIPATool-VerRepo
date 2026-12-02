@@ -2,14 +2,14 @@
  "appId": 6445910008,
  "arcade": true,
  "bundleId": "com.toshi.ppkp",
- "latestExternalVersionId": "894589768",
+ "latestExternalVersionId": "896091879",
  "name": "PPKP+",
  "schema": 1,
  "store": {
-  "date": "2026-11-17T22:46:30Z",
-  "version": "0.5.3"
+  "date": "2026-12-02T00:35:25Z",
+  "version": "0.5.4"
  },
- "updatedAt": "2026-11-27T10:48:09Z",
+ "updatedAt": "2026-12-02T15:28:35Z",
  "versions": {
   "855223966": {
    "ageRating": "13+",
@@ -166,6 +166,24 @@
    "status": "ok",
    "storeLabel": "0.5.3",
    "version": "0.5.3"
+  },
+  "896091879": {
+   "ageRating": "13+",
+   "artist": "SHIMADA TOSHIHIRO",
+   "build": "0.5.4",
+   "checkedAt": "2026-12-02T15:28:35Z",
+   "copyright": "© 2023-2026 Toshihiro Shimada. All rights reserved.",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "13.0",
+   "minimumOsName": "iOS",
+   "releaseDate": "2026-12-02T00:00:00",
+   "releaseDateDisplay": "2026-12-02",
+   "size": 69539643,
+   "status": "ok",
+   "storeLabel": "0.5.4",
+   "version": "0.5.4"
   }
  }
 }
