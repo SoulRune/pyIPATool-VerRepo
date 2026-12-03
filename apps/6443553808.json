@@ -2,14 +2,14 @@
  "appId": 6443553808,
  "arcade": true,
  "bundleId": "com.kooapps.snakearcade",
- "latestExternalVersionId": "893992291",
+ "latestExternalVersionId": "896273702",
  "name": "Snake.io+",
  "schema": 1,
  "store": {
-  "date": "2026-11-04T22:51:06Z",
-  "version": "1.0.19"
+  "date": "2026-12-02T18:31:16Z",
+  "version": "1.0.20"
  },
- "updatedAt": "2026-11-27T10:50:44Z",
+ "updatedAt": "2026-12-03T08:50:54Z",
  "versions": {
   "852451488": {
    "ageRating": "4+",
@@ -350,6 +350,24 @@
    "status": "ok",
    "storeLabel": "1.0.19",
    "version": "1.0.19"
+  },
+  "896273702": {
+   "ageRating": "4+",
+   "artist": "Kooapps",
+   "build": "261127.0",
+   "checkedAt": "2026-12-03T08:50:54Z",
+   "copyright": "© 2023 Kooapps LLC",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "15.0",
+   "minimumOsName": "iOS",
+   "releaseDate": "2026-12-02T00:00:00",
+   "releaseDateDisplay": "2026-12-02",
+   "size": 109442472,
+   "status": "ok",
+   "storeLabel": "1.0.20",
+   "version": "1.0.20"
   }
  }
 }
