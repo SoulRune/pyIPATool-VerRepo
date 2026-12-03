@@ -2,14 +2,14 @@
  "appId": 6502513973,
  "arcade": true,
  "bundleId": "com.lively.pawpaw",
- "latestExternalVersionId": "894559730",
+ "latestExternalVersionId": "896030870",
  "name": "Pusheen’s Place",
  "schema": 1,
  "store": {
-  "date": "2026-11-18T22:55:40Z",
-  "version": "1.1.0"
+  "date": "2026-12-02T22:41:43Z",
+  "version": "1.2.0"
  },
- "updatedAt": "2026-11-27T10:49:23Z",
+ "updatedAt": "2026-12-03T08:50:14Z",
  "versions": {
   "865829666": {
    "ageRating": "4+",
@@ -97,6 +97,41 @@
    "status": "ok",
    "storeLabel": "1.1.0",
    "version": "1.1.0"
+  },
+  "895638420": {
+   "ageRating": "4+",
+   "artist": "Electric Square Ltd",
+   "build": "6599.395414",
+   "checkedAt": "2026-12-03T08:50:14Z",
+   "copyright": "© 2024 Electric Square Ltd",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "16.0",
+   "minimumOsName": "iOS",
+   "releaseDate": "2026-12-02T00:00:00",
+   "releaseDateDisplay": "2026-12-02",
+   "size": 357566424,
+   "status": "ok",
+   "version": "1.2.0"
+  },
+  "896030870": {
+   "ageRating": "4+",
+   "artist": "Electric Square Ltd",
+   "build": "6599.395414",
+   "checkedAt": "2026-12-03T08:50:09Z",
+   "copyright": "© 2024 Electric Square Ltd",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "16.0",
+   "minimumOsName": "iOS",
+   "releaseDate": "2026-12-02T00:00:00",
+   "releaseDateDisplay": "2026-12-02",
+   "size": 357566424,
+   "status": "ok",
+   "storeLabel": "1.2.0",
+   "version": "1.2.0"
   }
  }
 }
