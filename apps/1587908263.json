@@ -2,14 +2,14 @@
  "appId": 1587908263,
  "arcade": true,
  "bundleId": "com.headupgames.bridgeconstructor-arcade",
- "latestExternalVersionId": "893671542",
+ "latestExternalVersionId": "896120723",
  "name": "Bridge Constructor+",
  "schema": 1,
  "store": {
-  "date": "2026-11-10T20:42:46Z",
-  "version": "15.3"
+  "date": "2026-12-02T18:33:35Z",
+  "version": "15.4"
  },
- "updatedAt": "2026-11-27T10:50:19Z",
+ "updatedAt": "2026-12-03T08:50:42Z",
  "versions": {
   "844360010": {
    "ageRating": "4+",
@@ -221,6 +221,24 @@
    "status": "ok",
    "storeLabel": "15.3",
    "version": "15.3.1169"
+  },
+  "896120723": {
+   "ageRating": "4+",
+   "artist": "Headup GmbH",
+   "build": "1173",
+   "checkedAt": "2026-12-03T08:50:42Z",
+   "copyright": "©2021 ClockStone Software GmbH, © 2021 Headup GmbH",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "15.0",
+   "minimumOsName": "iOS",
+   "releaseDate": "2026-12-02T00:00:00",
+   "releaseDateDisplay": "2026-12-02",
+   "size": 225279004,
+   "status": "ok",
+   "storeLabel": "15.4",
+   "version": "15.4.1173"
   }
  }
 }
