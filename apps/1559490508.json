@@ -2,14 +2,14 @@
  "appId": 1559490508,
  "arcade": true,
  "bundleId": "com.hipsterwhale.crossyarcade",
- "latestExternalVersionId": "889586210",
+ "latestExternalVersionId": "896638105",
  "name": "Crossy Road+",
  "schema": 1,
  "store": {
-  "date": "2026-09-04T20:16:17Z",
-  "version": "3.0.4"
+  "date": "2026-12-03T01:35:24Z",
+  "version": "3.0.5"
  },
- "updatedAt": "2026-11-27T10:50:47Z",
+ "updatedAt": "2026-12-03T08:51:05Z",
  "versions": {
   "840999404": {
    "ageRating": "9+",
@@ -176,6 +176,24 @@
    "status": "ok",
    "storeLabel": "3.0.4",
    "version": "3.0.4"
+  },
+  "896638105": {
+   "ageRating": "9+",
+   "artist": "HIPSTER WHALE",
+   "build": "26752",
+   "checkedAt": "2026-12-03T08:51:05Z",
+   "copyright": "© 2022 Hipster Whale Pty Ltd",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "15.0",
+   "minimumOsName": "iOS",
+   "releaseDate": "2026-12-03T00:00:00",
+   "releaseDateDisplay": "2026-12-03",
+   "size": 123333330,
+   "status": "ok",
+   "storeLabel": "3.0.5",
+   "version": "3.0.5"
   }
  }
 }
