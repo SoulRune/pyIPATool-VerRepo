@@ -2,14 +2,14 @@
  "appId": 6752933732,
  "arcade": true,
  "bundleId": "com.strayfawnstudio.dungeonclawlermobileplus",
- "latestExternalVersionId": "893003590",
+ "latestExternalVersionId": "895119983",
  "name": "Dungeon Clawler+",
  "schema": 1,
  "store": {
-  "date": "2026-10-21T20:30:53Z",
-  "version": "1.1.200"
+  "date": "2026-12-02T21:15:34Z",
+  "version": "1.2.2"
  },
- "updatedAt": "2026-11-27T10:49:29Z",
+ "updatedAt": "2026-12-03T08:50:29Z",
  "versions": {
   "878389892": {
    "ageRating": "9+",
@@ -113,6 +113,41 @@
    "status": "ok",
    "storeLabel": "1.1.200",
    "version": "1.1.200"
+  },
+  "894633991": {
+   "ageRating": "9+",
+   "artist": "Stray Fawn Studio",
+   "build": "11",
+   "checkedAt": "2026-12-03T08:50:29Z",
+   "copyright": "© 2024 Stray Fawn Studio",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "15.0",
+   "minimumOsName": "iOS",
+   "releaseDate": "2026-12-02T00:00:00",
+   "releaseDateDisplay": "2026-12-02",
+   "size": 353393484,
+   "status": "ok",
+   "version": "1.2.2"
+  },
+  "895119983": {
+   "ageRating": "9+",
+   "artist": "Stray Fawn Studio",
+   "build": "11",
+   "checkedAt": "2026-12-03T08:50:25Z",
+   "copyright": "© 2024 Stray Fawn Studio",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "15.0",
+   "minimumOsName": "iOS",
+   "releaseDate": "2026-12-02T00:00:00",
+   "releaseDateDisplay": "2026-12-02",
+   "size": 353393484,
+   "status": "ok",
+   "storeLabel": "1.2.2",
+   "version": "1.2.2"
   }
  }
 }
