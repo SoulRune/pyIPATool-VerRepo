@@ -2,14 +2,14 @@
  "appId": 6761451337,
  "arcade": true,
  "bundleId": "com.outfit7.mytalkingtom2.applearcade",
- "latestExternalVersionId": "888616986",
+ "latestExternalVersionId": "896019082",
  "name": "My Talking Tom 2+",
  "schema": 1,
  "store": {
-  "date": "2026-10-21T21:34:03Z",
-  "version": "26.5.1"
+  "date": "2026-12-02T22:47:35Z",
+  "version": "26.6"
  },
- "updatedAt": "2026-11-27T10:51:01Z",
+ "updatedAt": "2026-12-03T08:51:19Z",
  "versions": {
   "884000953": {
    "ageRating": "4+",
@@ -79,6 +79,24 @@
    "status": "ok",
    "storeLabel": "26.5.1",
    "version": "26.5.1"
+  },
+  "896019082": {
+   "ageRating": "4+",
+   "artist": "Outfit7 Limited",
+   "build": "26.6.0.30304",
+   "checkedAt": "2026-12-03T08:51:19Z",
+   "copyright": "© Outfit7 Limited",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "13.0",
+   "minimumOsName": "iOS",
+   "releaseDate": "2026-12-02T00:00:00",
+   "releaseDateDisplay": "2026-12-02",
+   "size": 168245748,
+   "status": "ok",
+   "storeLabel": "26.6",
+   "version": "26.6.0"
   }
  }
 }
