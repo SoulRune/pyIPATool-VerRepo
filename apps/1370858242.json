@@ -2,14 +2,14 @@
  "appId": 1370858242,
  "arcade": true,
  "bundleId": "jp.kiteretsu.zookeeper.world",
- "latestExternalVersionId": "892801852",
+ "latestExternalVersionId": "894190614",
  "name": "Zookeeper World",
  "schema": 1,
  "store": {
   "date": "2026-11-18T23:01:18Z",
   "version": "11.3.0"
  },
- "updatedAt": "2026-11-27T10:50:26Z",
+ "updatedAt": "2026-12-04T04:35:04Z",
  "versions": {
   "826646704": {
    "ageRating": "13+",
