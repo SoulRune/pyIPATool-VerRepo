@@ -2,14 +2,14 @@
  "appId": 1605596993,
  "arcade": true,
  "bundleId": "com.coffeestainstudios.goatsimulator.arcade",
- "latestExternalVersionId": "892282407",
+ "latestExternalVersionId": "893994117",
  "name": "Goat Simulator+",
  "schema": 1,
  "store": {
   "date": "2026-11-18T22:58:42Z",
   "version": "1.18"
  },
- "updatedAt": "2026-11-27T10:48:19Z",
+ "updatedAt": "2026-12-04T04:33:05Z",
  "versions": {
   "846677509": {
    "ageRating": "13+",
