@@ -1,14 +1,14 @@
 {
  "appId": 1504760106,
  "bundleId": "com.gamefirst.savetheearth",
- "latestExternalVersionId": "895036430",
+ "latestExternalVersionId": "895800217",
  "name": "Eco inc. Save the Earth",
  "schema": 1,
  "store": {
-  "date": "2026-11-17T00:47:58Z",
-  "version": "2.1.17"
+  "date": "2026-12-02T00:10:42Z",
+  "version": "2.1.22"
  },
- "updatedAt": "2026-11-29T06:42:04Z",
+ "updatedAt": "2026-12-04T04:39:47Z",
  "versions": {
   "835285224": {
    "artist": "GameFirst LLC",
@@ -861,6 +861,23 @@
    "status": "ok",
    "storeLabel": "2.1.17",
    "version": "2.1.17"
+  },
+  "895800217": {
+   "artist": "GameFirst LLC",
+   "build": "156",
+   "checkedAt": "2026-12-04T04:39:47Z",
+   "copyright": "© GameFirst LLC.",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "15.0",
+   "minimumOsName": "iOS",
+   "releaseDate": "2026-12-02T00:00:00",
+   "releaseDateDisplay": "2026-12-02",
+   "size": 272256610,
+   "status": "ok",
+   "storeLabel": "2.1.22",
+   "version": "2.1.22"
   }
  }
 }
