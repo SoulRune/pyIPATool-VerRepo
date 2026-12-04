@@ -1,0 +1,67 @@
+{
+ "appId": 6762112587,
+ "arcade": true,
+ "bundleId": "com.ubisoft.princeofpersia.thelostcrown.arcade.action.adventure.platform",
+ "latestExternalVersionId": "894536866",
+ "name": "Prince of Persia Lost Crown+",
+ "schema": 1,
+ "store": {
+  "date": "2026-12-03T08:00:00Z",
+  "version": "1.0.0"
+ },
+ "updatedAt": "2026-12-04T04:39:16Z",
+ "versions": {
+  "884444621": {
+   "ageRating": "13+",
+   "artist": "Ubisoft",
+   "build": "0",
+   "checkedAt": "2026-12-04T04:39:16Z",
+   "copyright": "© 2026 Ubisoft Entertainment. Based on Prince of Persia® created by Jordan Mechner. Prince of Persia is a trademark of Waterwheel Licensing LLC in the US and/or other countries used under license",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "16.4",
+   "minimumOsName": "iOS",
+   "releaseDate": "2026-11-03T00:00:00",
+   "releaseDateDisplay": "2026-11-03",
+   "size": 2525578385,
+   "status": "ok",
+   "version": "0.15.5"
+  },
+  "892342417": {
+   "ageRating": "13+",
+   "artist": "Ubisoft",
+   "build": "0",
+   "checkedAt": "2026-12-04T04:39:11Z",
+   "copyright": "© 2026 Ubisoft Entertainment. Based on Prince of Persia® created by Jordan Mechner. Prince of Persia is a trademark of Waterwheel Licensing LLC in the US and/or other countries used under license",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "16.4",
+   "minimumOsName": "iOS",
+   "releaseDate": "2026-11-03T00:00:00",
+   "releaseDateDisplay": "2026-11-03",
+   "size": 2525578385,
+   "status": "ok",
+   "version": "0.15.5"
+  },
+  "894536866": {
+   "ageRating": "13+",
+   "artist": "Ubisoft",
+   "build": "0",
+   "checkedAt": "2026-12-04T04:39:04Z",
+   "copyright": "© 2026 Ubisoft Entertainment. Based on Prince of Persia® created by Jordan Mechner. Prince of Persia is a trademark of Waterwheel Licensing LLC in the US and/or other countries used under license",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "16.4",
+   "minimumOsName": "iOS",
+   "releaseDate": "2026-11-06T00:00:00",
+   "releaseDateDisplay": "2026-11-06",
+   "size": 2525528330,
+   "status": "ok",
+   "storeLabel": "1.0.0",
+   "version": "1.0.0"
+  }
+ }
+}
