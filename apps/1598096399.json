@@ -2,14 +2,14 @@
  "appId": 1598096399,
  "arcade": true,
  "bundleId": "com.halfbrick.jetpackjoyride2",
- "latestExternalVersionId": "894141592",
+ "latestExternalVersionId": "895112824",
  "name": "Jetpack Joyride 2",
  "schema": 1,
  "store": {
   "date": "2026-11-20T00:41:57Z",
   "version": "5.7.10"
  },
- "updatedAt": "2026-11-27T10:50:35Z",
+ "updatedAt": "2026-12-04T04:35:12Z",
  "versions": {
   "845675659": {
    "ageRating": "9+",
