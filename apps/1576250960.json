@@ -2,14 +2,14 @@
  "appId": 1576250960,
  "arcade": true,
  "bundleId": "com.crayolallc.crayola-create-and-play-plus",
- "latestExternalVersionId": "893223652",
+ "latestExternalVersionId": "894726842",
  "name": "Crayola Create and Play+",
  "schema": 1,
  "store": {
-  "date": "2026-11-04T22:46:05Z",
-  "version": "2.63"
+  "date": "2026-12-02T22:43:07Z",
+  "version": "2.64.0"
  },
- "updatedAt": "2026-11-27T10:52:34Z",
+ "updatedAt": "2026-12-04T04:37:34Z",
  "versions": {
   "843062194": {
    "ageRating": "4+",
@@ -1492,6 +1492,24 @@
    "status": "ok",
    "storeLabel": "2.63",
    "version": "2.63"
+  },
+  "894726842": {
+   "ageRating": "4+",
+   "artist": "RED GAMES CO, LLC",
+   "build": "7034",
+   "checkedAt": "2026-12-04T04:37:34Z",
+   "copyright": "© 2026 Crayola",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "15",
+   "minimumOsName": "iOS",
+   "releaseDate": "2026-12-02T00:00:00",
+   "releaseDateDisplay": "2026-12-02",
+   "size": 1628050281,
+   "status": "ok",
+   "storeLabel": "2.64.0",
+   "version": "2.64"
   }
  }
 }
