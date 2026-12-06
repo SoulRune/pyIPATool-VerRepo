@@ -2,14 +2,14 @@
  "appId": 6502628901,
  "arcade": true,
  "bundleId": "com.protostar.mowing.arcade",
- "latestExternalVersionId": "892309898",
+ "latestExternalVersionId": "895188019",
  "name": "It's Literally Just Mowing+",
  "schema": 1,
  "store": {
-  "date": "2026-10-19T02:55:40Z",
-  "version": "2.5.4"
+  "date": "2026-12-04T17:28:11Z",
+  "version": "2.5.5"
  },
- "updatedAt": "2026-12-04T04:31:24Z",
+ "updatedAt": "2026-12-06T17:03:42Z",
  "versions": {
   "865911573": {
    "ageRating": "4+",
@@ -435,6 +435,24 @@
    "status": "ok",
    "storeLabel": "2.5.4",
    "version": "2.5.4"
+  },
+  "895188019": {
+   "ageRating": "4+",
+   "artist": "Protostar",
+   "build": "14065",
+   "checkedAt": "2026-12-06T17:03:42Z",
+   "copyright": "© Protostar Games PTY LTD",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "13.0",
+   "minimumOsName": "iOS",
+   "releaseDate": "2026-12-04T00:00:00",
+   "releaseDateDisplay": "2026-12-04",
+   "size": 289734104,
+   "status": "ok",
+   "storeLabel": "2.5.5",
+   "version": "2.5.5"
   }
  }
 }
