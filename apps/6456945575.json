@@ -2,14 +2,14 @@
  "appId": 6456945575,
  "arcade": true,
  "bundleId": "com.gameloft.DisneyDreamlightValley.arcade",
- "latestExternalVersionId": "895592963",
+ "latestExternalVersionId": "896592254",
  "name": "Disney Dreamlight Valley",
  "schema": 1,
  "store": {
-  "date": "2026-11-20T22:31:23Z",
-  "version": "1.26.2"
+  "date": "2026-12-09T13:56:48Z",
+  "version": "1.26.10"
  },
- "updatedAt": "2026-12-04T04:31:16Z",
+ "updatedAt": "2026-12-09T16:18:55Z",
  "versions": {
   "858905675": {
    "ageRating": "4+",
@@ -718,6 +718,24 @@
    "status": "ok",
    "storeLabel": "1.26.2",
    "version": "1.26.2"
+  },
+  "896592254": {
+   "ageRating": "4+",
+   "artist": "Gameloft",
+   "build": "336551",
+   "checkedAt": "2026-12-09T16:18:55Z",
+   "copyright": "© 2023 Disney. © 2023 Disney/Pixar. © 2023 Gameloft. All Rights Reserved.",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "14.0",
+   "minimumOsName": "iOS",
+   "releaseDate": "2026-12-09T00:00:00",
+   "releaseDateDisplay": "2026-12-09",
+   "size": 3390989890,
+   "status": "ok",
+   "storeLabel": "1.26.10",
+   "version": "1.26.10"
   }
  }
 }
