@@ -2,14 +2,14 @@
  "appId": 6670519946,
  "arcade": true,
  "bundleId": "jp.co.imagineer.sumikkogurashi.sumisumi.arcade",
- "latestExternalVersionId": "893894979",
+ "latestExternalVersionId": "896085778",
  "name": "SUMI SUMI : Matching Puzzle+",
  "schema": 1,
  "store": {
-  "date": "2026-11-05T22:32:03Z",
-  "version": "1.18.0"
+  "date": "2026-12-07T05:03:50Z",
+  "version": "1.19.0"
  },
- "updatedAt": "2026-12-04T04:36:46Z",
+ "updatedAt": "2026-12-09T16:20:33Z",
  "versions": {
   "868765650": {
    "ageRating": "4+",
@@ -384,6 +384,24 @@
    "status": "ok",
    "storeLabel": "1.18.0",
    "version": "1.18.0"
+  },
+  "896085778": {
+   "ageRating": "4+",
+   "artist": "Imagineer Co.,Ltd.",
+   "build": "1.19.0.1318",
+   "checkedAt": "2026-12-09T16:20:33Z",
+   "copyright": "© 2025 San-X Co., Ltd. All Rights Reserved. © Imagineer Co., Ltd.",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "13.0",
+   "minimumOsName": "iOS",
+   "releaseDate": "2026-12-07T00:00:00",
+   "releaseDateDisplay": "2026-12-07",
+   "size": 459870797,
+   "status": "ok",
+   "storeLabel": "1.19.0",
+   "version": "1.19.0"
   }
  }
 }
