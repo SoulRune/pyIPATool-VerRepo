@@ -2,14 +2,14 @@
  "appId": 6762112587,
  "arcade": true,
  "bundleId": "com.ubisoft.princeofpersia.thelostcrown.arcade.action.adventure.platform",
- "latestExternalVersionId": "894536866",
+ "latestExternalVersionId": "895201070",
  "name": "Prince of Persia Lost Crown+",
  "schema": 1,
  "store": {
-  "date": "2026-12-03T08:00:00Z",
-  "version": "1.0.0"
+  "date": "2026-12-08T16:43:48Z",
+  "version": "1.0.3"
  },
- "updatedAt": "2026-12-04T04:39:16Z",
+ "updatedAt": "2026-12-09T16:21:17Z",
  "versions": {
   "884444621": {
    "ageRating": "13+",
@@ -62,6 +62,24 @@
    "status": "ok",
    "storeLabel": "1.0.0",
    "version": "1.0.0"
+  },
+  "895201070": {
+   "ageRating": "13+",
+   "artist": "Ubisoft",
+   "build": "744",
+   "checkedAt": "2026-12-09T16:21:17Z",
+   "copyright": "© 2026 Ubisoft Entertainment. Based on Prince of Persia® created by Jordan Mechner. Prince of Persia is a trademark of Waterwheel Licensing LLC in the US and/or other countries used under license",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "16.4",
+   "minimumOsName": "iOS",
+   "releaseDate": "2026-12-08T00:00:00",
+   "releaseDateDisplay": "2026-12-08",
+   "size": 2522815132,
+   "status": "ok",
+   "storeLabel": "1.0.3",
+   "version": "1.0.3"
   }
  }
 }
