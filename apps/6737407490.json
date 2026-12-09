@@ -2,14 +2,14 @@
  "appId": 6737407490,
  "arcade": true,
  "bundleId": "jp.co.altplus.EverybodyShogi",
- "latestExternalVersionId": "892210520",
+ "latestExternalVersionId": "896658568",
  "name": "Everybody Shogi",
  "schema": 1,
  "store": {
-  "date": "2026-10-21T21:37:11Z",
-  "version": "1.7.0"
+  "date": "2026-12-07T16:53:28Z",
+  "version": "1.7.1"
  },
- "updatedAt": "2026-12-04T04:35:54Z",
+ "updatedAt": "2026-12-09T16:20:20Z",
  "versions": {
   "869971361": {
    "ageRating": "4+",
@@ -249,6 +249,24 @@
    "status": "ok",
    "storeLabel": "1.7.0",
    "version": "1.7.0"
+  },
+  "896658568": {
+   "ageRating": "4+",
+   "artist": "AltPlus Inc.",
+   "build": "300",
+   "checkedAt": "2026-12-09T16:20:20Z",
+   "copyright": "© 2025 AltPlus Inc.",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "15.0",
+   "minimumOsName": "iOS",
+   "releaseDate": "2026-12-07T00:00:00",
+   "releaseDateDisplay": "2026-12-07",
+   "size": 275436051,
+   "status": "ok",
+   "storeLabel": "1.7.1",
+   "version": "1.7.1"
   }
  }
 }
