@@ -2,14 +2,14 @@
  "appId": 6466410976,
  "arcade": true,
  "bundleId": "com.ninjakiwi.bloonstdbattles2plus",
- "latestExternalVersionId": "888123183",
+ "latestExternalVersionId": "896189118",
  "name": "Bloons TD Battles 2+",
  "schema": 1,
  "store": {
-  "date": "2026-07-20T14:14:02Z",
-  "version": "4.13"
+  "date": "2026-12-07T19:58:40Z",
+  "version": "4.14"
  },
- "updatedAt": "2026-12-04T04:32:26Z",
+ "updatedAt": "2026-12-09T16:19:24Z",
  "versions": {
   "859913298": {
    "ageRating": "9+",
@@ -548,6 +548,24 @@
    "status": "ok",
    "storeLabel": "4.13",
    "version": "4.13"
+  },
+  "896189118": {
+   "ageRating": "9+",
+   "artist": "Ninja Kiwi",
+   "build": "29428",
+   "checkedAt": "2026-12-09T16:19:24Z",
+   "copyright": "© 2024 Ninja Kiwi Limited",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "13.0",
+   "minimumOsName": "iOS",
+   "releaseDate": "2026-12-07T00:00:00",
+   "releaseDateDisplay": "2026-12-07",
+   "size": 1041708807,
+   "status": "ok",
+   "storeLabel": "4.14",
+   "version": "4.14"
   }
  }
 }
