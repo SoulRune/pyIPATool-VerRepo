@@ -2,14 +2,14 @@
  "appId": 1576663233,
  "arcade": true,
  "bundleId": "com.snowman.altos-adventure.the-spirit-of-the-mountain",
- "latestExternalVersionId": "893623196",
+ "latestExternalVersionId": "896491754",
  "name": "Alto's Adventure — Remastered",
  "schema": 1,
  "store": {
-  "date": "2026-11-05T01:15:15Z",
-  "version": "1.9.0"
+  "date": "2026-12-07T21:37:07Z",
+  "version": "1.9.1"
  },
- "updatedAt": "2026-12-04T04:38:28Z",
+ "updatedAt": "2026-12-09T16:21:01Z",
  "versions": {
   "843107902": {
    "ageRating": "4+",
@@ -163,6 +163,24 @@
    "status": "ok",
    "storeLabel": "1.9.0",
    "version": "1.9.0"
+  },
+  "896491754": {
+   "ageRating": "4+",
+   "artist": "Snowman",
+   "build": "0",
+   "checkedAt": "2026-12-09T16:21:01Z",
+   "copyright": "© 2021 Built By Snowman, Inc.",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "15.0",
+   "minimumOsName": "iOS",
+   "releaseDate": "2026-12-07T00:00:00",
+   "releaseDateDisplay": "2026-12-07",
+   "size": 129687517,
+   "status": "ok",
+   "storeLabel": "1.9.1",
+   "version": "1.9.1"
   }
  }
 }
