@@ -2,14 +2,14 @@
  "appId": 6476141662,
  "arcade": true,
  "bundleId": "com.fugo.wowsearch.arc",
- "latestExternalVersionId": "895202079",
+ "latestExternalVersionId": "896301248",
  "name": "Words of Wonders: Search+",
  "schema": 1,
  "store": {
-  "date": "2026-11-13T22:34:28Z",
-  "version": "4.13.3"
+  "date": "2026-12-08T19:09:57Z",
+  "version": "4.14.0"
  },
- "updatedAt": "2026-12-04T04:38:11Z",
+ "updatedAt": "2026-12-09T16:20:47Z",
  "versions": {
   "862939979": {
    "ageRating": "4+",
@@ -317,6 +317,24 @@
    "status": "ok",
    "storeLabel": "4.13.3",
    "version": "4.13.3"
+  },
+  "896301248": {
+   "ageRating": "4+",
+   "artist": "FUGO BILISIM TEKNOLOJILERI VE YAZILIM TICARET ANONIM SIRKETI",
+   "build": "6466032",
+   "checkedAt": "2026-12-09T16:20:47Z",
+   "copyright": "© Fugo Games",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "15.0",
+   "minimumOsName": "iOS",
+   "releaseDate": "2026-12-08T00:00:00",
+   "releaseDateDisplay": "2026-12-08",
+   "size": 209052083,
+   "status": "ok",
+   "storeLabel": "4.14.0",
+   "version": "4.14.0"
   }
  }
 }
