@@ -2,14 +2,14 @@
  "appId": 6748041195,
  "arcade": true,
  "bundleId": "games.engaged.pocketcity2",
- "latestExternalVersionId": "893105892",
+ "latestExternalVersionId": "896612565",
  "name": "Pocket City 2+",
  "schema": 1,
  "store": {
-  "date": "2026-10-21T21:33:52Z",
-  "version": "1.2.3"
+  "date": "2026-12-09T23:08:41Z",
+  "version": "1.2.4"
  },
- "updatedAt": "2026-12-04T04:34:29Z",
+ "updatedAt": "2026-12-11T11:46:19Z",
  "versions": {
   "876049083": {
    "ageRating": "9+",
@@ -156,6 +156,22 @@
    "status": "ok",
    "storeLabel": "1.2.3",
    "version": "2.030"
+  },
+  "896612565": {
+   "ageRating": "9+",
+   "artist": "Engaged Labs Inc",
+   "build": "2097",
+   "checkedAt": "2026-12-11T11:46:19Z",
+   "copyright": "© Copyright 2026 Engaged Labs, Inc",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "15.0",
+   "minimumOsName": "iOS",
+   "releaseDateDisplay": "Unknown (2026-07-02)",
+   "size": 222017572,
+   "status": "ok",
+   "version": "2.031"
   }
  }
 }
