@@ -2,14 +2,14 @@
  "appId": 1584423325,
  "arcade": true,
  "bundleId": "com.ninjakiwi.bloonstd6plus",
- "latestExternalVersionId": "896816108",
+ "latestExternalVersionId": "897232496",
  "name": "Bloons TD 6+",
  "schema": 1,
  "store": {
-  "date": "2026-12-07T21:38:45Z",
-  "version": "58.1"
+  "date": "2026-12-10T00:27:45Z",
+  "version": "58.2"
  },
- "updatedAt": "2026-12-09T16:19:38Z",
+ "updatedAt": "2026-12-11T11:45:59Z",
  "versions": {
   "843953328": {
    "ageRating": "9+",
@@ -1755,6 +1755,22 @@
    "status": "ok",
    "storeLabel": "58.1",
    "version": "58.1"
+  },
+  "897232496": {
+   "ageRating": "9+",
+   "artist": "Ninja Kiwi",
+   "build": "12456",
+   "checkedAt": "2026-12-11T11:45:59Z",
+   "copyright": "© 2022 Ninja Kiwi Limited",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "15.0",
+   "minimumOsName": "iOS",
+   "releaseDateDisplay": "Unknown (2022-02-11)",
+   "size": 1127457034,
+   "status": "ok",
+   "version": "58.2"
   }
  }
 }
