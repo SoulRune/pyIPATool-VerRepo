@@ -2,14 +2,14 @@
  "appId": 1616814625,
  "arcade": true,
  "bundleId": "com.orbitalknight.castlearcade",
- "latestExternalVersionId": "892336619",
+ "latestExternalVersionId": "896005024",
  "name": "Castle Crumble",
  "schema": 1,
  "store": {
-  "date": "2026-10-14T21:45:55Z",
-  "version": "1.29.0"
+  "date": "2026-12-10T00:09:09Z",
+  "version": "1.30.0"
  },
- "updatedAt": "2026-12-04T04:31:10Z",
+ "updatedAt": "2026-12-11T11:45:44Z",
  "versions": {
   "848018245": {
    "ageRating": "9+",
@@ -699,6 +699,24 @@
    "status": "ok",
    "storeLabel": "1.29.0",
    "version": "1.29.0"
+  },
+  "896005024": {
+   "ageRating": "9+",
+   "artist": "Orbital Knight sp. z o.o.",
+   "build": "3",
+   "checkedAt": "2026-12-11T11:45:44Z",
+   "copyright": "© Orbital Knight 2022",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "15.0",
+   "minimumOsName": "iOS",
+   "releaseDate": "2026-12-10T00:00:00",
+   "releaseDateDisplay": "2026-12-10",
+   "size": 990926639,
+   "status": "ok",
+   "storeLabel": "1.30.0",
+   "version": "1.30.0"
   }
  }
 }
