@@ -2,14 +2,14 @@
  "appId": 6759712869,
  "arcade": true,
  "bundleId": "com.kwalee.drawitplus",
- "latestExternalVersionId": "894139524",
+ "latestExternalVersionId": "896758730",
  "name": "Draw it+",
  "schema": 1,
  "store": {
-  "date": "2026-10-31T00:06:21Z",
-  "version": "1.0.4"
+  "date": "2026-12-11T00:18:53Z",
+  "version": "1.0.5"
  },
- "updatedAt": "2026-12-04T04:37:11Z",
+ "updatedAt": "2026-12-11T11:46:56Z",
  "versions": {
   "882817693": {
    "ageRating": "4+",
@@ -79,6 +79,22 @@
    "status": "ok",
    "storeLabel": "1.0.4",
    "version": "1.0.4"
+  },
+  "896758730": {
+   "ageRating": "4+",
+   "artist": "Kwalee Ltd",
+   "build": "1.0.5.3162",
+   "checkedAt": "2026-12-11T11:46:56Z",
+   "copyright": "© (C) Copyright 2019-2026, Kwalee LTD",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "15.6",
+   "minimumOsName": "iOS",
+   "releaseDateDisplay": "Unknown (2026-07-02)",
+   "size": 191135541,
+   "status": "ok",
+   "version": "1.0.5"
   }
  }
 }
