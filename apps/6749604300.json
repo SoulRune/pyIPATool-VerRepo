@@ -2,14 +2,14 @@
  "appId": 6749604300,
  "arcade": true,
  "bundleId": "jp.arcsystemworks.kusa",
- "latestExternalVersionId": "895561705",
+ "latestExternalVersionId": "896832149",
  "name": "River City Survivors",
  "schema": 1,
  "store": {
-  "date": "2026-12-02T22:44:18Z",
-  "version": "1.0.5"
+  "date": "2026-12-10T18:16:49Z",
+  "version": "1.0.6"
  },
- "updatedAt": "2026-12-04T04:32:55Z",
+ "updatedAt": "2026-12-11T11:46:10Z",
  "versions": {
   "877013243": {
    "ageRating": "9+",
@@ -115,6 +115,22 @@
    "status": "ok",
    "storeLabel": "1.0.5",
    "version": "1.0.5"
+  },
+  "896832149": {
+   "ageRating": "9+",
+   "artist": "ARC SYSTEM WORKS",
+   "build": "1433",
+   "checkedAt": "2026-12-11T11:46:10Z",
+   "copyright": "© ARC SYSTEM WORKS",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "16.0",
+   "minimumOsName": "iOS",
+   "releaseDateDisplay": "Unknown (2026-10-01)",
+   "size": 509077272,
+   "status": "ok",
+   "version": "1.0.6"
   }
  }
 }
