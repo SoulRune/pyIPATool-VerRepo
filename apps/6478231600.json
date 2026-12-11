@@ -2,14 +2,14 @@
  "appId": 6478231600,
  "arcade": true,
  "bundleId": "com.chinykian.aslightchanceofsawbladesplus",
- "latestExternalVersionId": "894088495",
+ "latestExternalVersionId": "896284959",
  "name": "A Slight Chance of Sawblades+",
  "schema": 1,
  "store": {
-  "date": "2026-11-02T19:25:13Z",
-  "version": "1.47.0"
+  "date": "2026-12-09T17:38:37Z",
+  "version": "1.48.0"
  },
- "updatedAt": "2026-12-04T04:36:49Z",
+ "updatedAt": "2026-12-11T11:46:39Z",
  "versions": {
   "863921921": {
    "ageRating": "9+",
@@ -615,6 +615,22 @@
    "status": "ok",
    "storeLabel": "1.47.0",
    "version": "1.47.0"
+  },
+  "896284959": {
+   "ageRating": "9+",
+   "artist": "Yong Kian Chin",
+   "build": "0",
+   "checkedAt": "2026-12-11T11:46:39Z",
+   "copyright": "© 2022 Chinykian Games",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "15.0",
+   "minimumOsName": "iOS",
+   "releaseDateDisplay": "Unknown (2024-05-02)",
+   "size": 62708667,
+   "status": "ok",
+   "version": "1.48.0"
   }
  }
 }
