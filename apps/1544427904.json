@@ -2,14 +2,14 @@
  "appId": 1544427904,
  "arcade": true,
  "bundleId": "com.edengames.stradale",
- "latestExternalVersionId": "891533967",
+ "latestExternalVersionId": "895559364",
  "name": "Gear.Club Stradale",
  "schema": 1,
  "store": {
-  "date": "2026-10-28T22:26:02Z",
-  "version": "1.37.0"
+  "date": "2026-12-10T00:23:00Z",
+  "version": "1.38.0"
  },
- "updatedAt": "2026-12-04T04:37:24Z",
+ "updatedAt": "2026-12-11T11:47:14Z",
  "versions": {
   "839610858": {
    "ageRating": "4+",
@@ -725,6 +725,22 @@
    "status": "ok",
    "storeLabel": "1.37.0",
    "version": "1.37.0"
+  },
+  "895559364": {
+   "ageRating": "4+",
+   "artist": "Eden Games S.A.S.",
+   "build": "1731",
+   "checkedAt": "2026-12-11T11:47:14Z",
+   "copyright": "© Eden Games",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "13.0",
+   "minimumOsName": "iOS",
+   "releaseDateDisplay": "Unknown (2022-04-08)",
+   "size": 2508757174,
+   "status": "ok",
+   "version": "1.38.0"
   }
  }
 }
