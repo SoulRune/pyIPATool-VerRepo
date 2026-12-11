@@ -2,14 +2,14 @@
  "appId": 1370858242,
  "arcade": true,
  "bundleId": "jp.kiteretsu.zookeeper.world",
- "latestExternalVersionId": "894190614",
+ "latestExternalVersionId": "895694409",
  "name": "Zookeeper World",
  "schema": 1,
  "store": {
-  "date": "2026-11-18T23:01:18Z",
-  "version": "11.3.0"
+  "date": "2026-12-09T23:09:24Z",
+  "version": "11.4.0"
  },
- "updatedAt": "2026-12-04T04:35:04Z",
+ "updatedAt": "2026-12-11T11:46:29Z",
  "versions": {
   "826646704": {
    "ageRating": "13+",
@@ -1530,6 +1530,22 @@
    "status": "ok",
    "storeLabel": "11.3.0",
    "version": "11.3.0"
+  },
+  "895694409": {
+   "ageRating": "13+",
+   "artist": "KITERETSU INC.",
+   "build": "579",
+   "checkedAt": "2026-12-11T11:46:29Z",
+   "copyright": "© KITERETSU Inc.",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "13.0",
+   "minimumOsName": "iOS",
+   "releaseDateDisplay": "Unknown (2021-09-10)",
+   "size": 508407213,
+   "status": "ok",
+   "version": "11.4.0"
   }
  }
 }
