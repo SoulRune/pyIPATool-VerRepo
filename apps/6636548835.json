@@ -2,14 +2,14 @@
  "appId": 6636548835,
  "arcade": true,
  "bundleId": "com.monstronauts.potionpunch2plus",
- "latestExternalVersionId": "896664285",
+ "latestExternalVersionId": "897341973",
  "name": "Potion Punch 2+",
  "schema": 1,
  "store": {
   "date": "2026-12-09T23:09:52Z",
   "version": "1.54.00"
  },
- "updatedAt": "2026-12-11T11:47:06Z",
+ "updatedAt": "2026-12-14T17:32:34Z",
  "versions": {
   "868238584": {
    "ageRating": "4+",
@@ -571,6 +571,23 @@
    "size": 708184553,
    "status": "ok",
    "version": "1.54.00"
+  },
+  "897341973": {
+   "ageRating": "4+",
+   "artist": "Monstronauts",
+   "build": "2710",
+   "checkedAt": "2026-12-14T17:32:34Z",
+   "copyright": "© 2026 Monstronauts Inc.",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "15.0",
+   "minimumOsName": "iOS",
+   "releaseDateDisplay": "Unknown (2026-01-08)",
+   "size": 708244925,
+   "status": "ok",
+   "storeLabel": "1.54.01",
+   "version": "1.54.01"
   }
  }
 }
