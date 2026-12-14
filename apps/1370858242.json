@@ -9,7 +9,7 @@
   "date": "2026-12-09T23:09:24Z",
   "version": "11.4.0"
  },
- "updatedAt": "2026-12-11T11:46:29Z",
+ "updatedAt": "2026-12-14T18:26:54Z",
  "versions": {
   "826646704": {
    "ageRating": "13+",
@@ -1545,6 +1545,7 @@
    "releaseDateDisplay": "Unknown (2021-09-10)",
    "size": 508407213,
    "status": "ok",
+   "storeLabel": "11.4.0",
    "version": "11.4.0"
   }
  }
