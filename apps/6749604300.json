@@ -9,7 +9,7 @@
   "date": "2026-12-10T18:16:49Z",
   "version": "1.0.6"
  },
- "updatedAt": "2026-12-11T11:46:10Z",
+ "updatedAt": "2026-12-14T18:48:53Z",
  "versions": {
   "877013243": {
    "ageRating": "9+",
@@ -130,6 +130,7 @@
    "releaseDateDisplay": "Unknown (2026-10-01)",
    "size": 509077272,
    "status": "ok",
+   "storeLabel": "1.0.6",
    "version": "1.0.6"
   }
  }
