@@ -2,14 +2,14 @@
  "appId": 1616322502,
  "arcade": true,
  "bundleId": "net.foddy.gettingoveritplus",
- "latestExternalVersionId": "896786483",
+ "latestExternalVersionId": "897229603",
  "name": "Getting Over It+",
  "schema": 1,
  "store": {
-  "date": "2026-12-08T00:02:25Z",
-  "version": "1.95"
+  "date": "2026-12-15T23:59:58Z",
+  "version": "1.96"
  },
- "updatedAt": "2026-12-11T11:47:20Z",
+ "updatedAt": "2026-12-16T04:37:39Z",
  "versions": {
   "847950472": {
    "ageRating": "4+",
@@ -111,6 +111,24 @@
    "status": "ok",
    "storeLabel": "1.95",
    "version": "1.95"
+  },
+  "897229603": {
+   "ageRating": "4+",
+   "artist": "Bennett Foddy",
+   "build": "1",
+   "checkedAt": "2026-12-16T04:37:39Z",
+   "copyright": "© 2017 Bennett Foddy",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "15.0",
+   "minimumOsName": "iOS",
+   "releaseDate": "2026-12-15T00:00:00",
+   "releaseDateDisplay": "2026-12-15",
+   "size": 188003363,
+   "status": "ok",
+   "storeLabel": "1.96",
+   "version": "1.96"
   }
  }
 }
