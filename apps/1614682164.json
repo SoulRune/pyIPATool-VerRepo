@@ -2,14 +2,14 @@
  "appId": 1614682164,
  "arcade": true,
  "bundleId": "com.pomelogames.Outlanders2",
- "latestExternalVersionId": "894234684",
+ "latestExternalVersionId": "896311798",
  "name": "Outlanders 2",
  "schema": 1,
  "store": {
-  "date": "2026-11-18T22:58:05Z",
-  "version": "29"
+  "date": "2026-12-15T20:20:39Z",
+  "version": "30"
  },
- "updatedAt": "2026-12-04T04:38:43Z",
+ "updatedAt": "2026-12-16T04:37:17Z",
  "versions": {
   "847763184": {
    "ageRating": "13+",
@@ -549,6 +549,24 @@
    "status": "ok",
    "storeLabel": "29",
    "version": "32"
+  },
+  "896311798": {
+   "ageRating": "13+",
+   "artist": "Pomelo Games",
+   "build": "261",
+   "checkedAt": "2026-12-16T04:37:17Z",
+   "copyright": "© 2024 Outbox SRL",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "15.0",
+   "minimumOsName": "iOS",
+   "releaseDate": "2026-12-15T00:00:00",
+   "releaseDateDisplay": "2026-12-15",
+   "size": 1236598733,
+   "status": "ok",
+   "storeLabel": "30",
+   "version": "33"
   }
  }
 }
