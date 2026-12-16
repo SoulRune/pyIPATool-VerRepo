@@ -2,14 +2,14 @@
  "appId": 1634749545,
  "arcade": true,
  "bundleId": "jp.gamestart.japaneserural",
- "latestExternalVersionId": "891907786",
+ "latestExternalVersionId": "895465830",
  "name": "Japanese Rural Life Adventure",
  "schema": 1,
  "store": {
-  "date": "2026-10-15T17:30:56Z",
-  "version": "1.24.0"
+  "date": "2026-12-15T19:30:16Z",
+  "version": "1.25.1"
  },
- "updatedAt": "2026-12-04T04:34:51Z",
+ "updatedAt": "2026-12-16T04:36:54Z",
  "versions": {
   "850858513": {
    "ageRating": "4+",
@@ -1253,6 +1253,24 @@
    "status": "ok",
    "storeLabel": "1.24.0",
    "version": "1.24.0"
+  },
+  "895465830": {
+   "ageRating": "4+",
+   "artist": "GAME START LLC",
+   "build": "2707",
+   "checkedAt": "2026-12-16T04:36:54Z",
+   "copyright": "© 2023 GAME START LLC",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "15.0",
+   "minimumOsName": "iOS",
+   "releaseDate": "2026-12-15T00:00:00",
+   "releaseDateDisplay": "2026-12-15",
+   "size": 114590991,
+   "status": "ok",
+   "storeLabel": "1.25.1",
+   "version": "1.25.1"
   }
  }
 }
