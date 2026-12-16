@@ -2,35 +2,35 @@
  "appId": 1098342019,
  "arcade": true,
  "bundleId": "com.rac7.SneakySasquatch",
- "latestExternalVersionId": "894598235",
+ "latestExternalVersionId": "895075392",
  "name": "Sneaky Sasquatch",
  "schema": 1,
  "store": {
-  "date": "2026-11-05T23:52:15Z",
-  "version": "2.2.2"
+  "date": "2026-12-15T22:26:00Z",
+  "version": "2.3"
  },
- "updatedAt": "2026-12-04T04:30:51Z",
+ "updatedAt": "2026-12-16T04:36:45Z",
  "versions": {
   "816904780": {
-   "checkedAt": "2026-12-04T04:30:51Z",
+   "checkedAt": "2026-12-16T04:36:45Z",
    "error": "redownload request failed: unexpected response from Apple (downloaddispatch.itunes.apple.com: HTTP 403, text/xml)",
    "listedByApple": true,
    "status": "unknown"
   },
   "832252653": {
-   "checkedAt": "2026-12-04T04:30:48Z",
+   "checkedAt": "2026-12-16T04:36:43Z",
    "error": "redownload request failed: unexpected response from Apple (downloaddispatch.itunes.apple.com: HTTP 403, text/xml)",
    "listedByApple": true,
    "status": "unknown"
   },
   "832579834": {
-   "checkedAt": "2026-12-04T04:30:46Z",
+   "checkedAt": "2026-12-16T04:36:42Z",
    "error": "redownload request failed: unexpected response from Apple (downloaddispatch.itunes.apple.com: HTTP 403, text/xml)",
    "listedByApple": true,
    "status": "unknown"
   },
   "832667115": {
-   "checkedAt": "2026-12-04T04:30:44Z",
+   "checkedAt": "2026-12-16T04:36:40Z",
    "error": "redownload request failed: unexpected response from Apple (downloaddispatch.itunes.apple.com: HTTP 403, text/xml)",
    "listedByApple": true,
    "status": "unknown"
@@ -52,7 +52,7 @@
    "version": "1.0.6"
   },
   "832779426": {
-   "checkedAt": "2026-12-04T04:30:41Z",
+   "checkedAt": "2026-12-16T04:36:39Z",
    "error": "redownload request failed: unexpected response from Apple (downloaddispatch.itunes.apple.com: HTTP 403, text/xml)",
    "listedByApple": true,
    "status": "unknown"
@@ -1254,6 +1254,24 @@
    "status": "ok",
    "storeLabel": "2.2.2",
    "version": "2.2.2"
+  },
+  "895075392": {
+   "ageRating": "4+",
+   "artist": "RAC7 Games",
+   "build": "2105",
+   "checkedAt": "2026-12-16T04:36:35Z",
+   "copyright": "© 2025 Apple Inc. All rights reserved.",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "15.6",
+   "minimumOsName": "iOS",
+   "releaseDate": "2026-12-15T00:00:00",
+   "releaseDateDisplay": "2026-12-15",
+   "size": 430920350,
+   "status": "ok",
+   "storeLabel": "2.3",
+   "version": "2.3"
   }
  }
 }
