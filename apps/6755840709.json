@@ -2,14 +2,14 @@
  "appId": 6755840709,
  "arcade": true,
  "bundleId": "com.ea.arcade.pvzreplanted",
- "latestExternalVersionId": "896155590",
+ "latestExternalVersionId": "897510341",
  "name": "Plants vs. Zombies™: Replanted",
  "schema": 1,
  "store": {
-  "date": "2026-12-03T08:00:00Z",
-  "version": "1.6.401"
+  "date": "2026-12-15T01:48:37Z",
+  "version": "1.6.402"
  },
- "updatedAt": "2026-12-06T17:04:07Z",
+ "updatedAt": "2026-12-16T04:37:27Z",
  "versions": {
   "880155509": {
    "ageRating": "9+",
@@ -79,6 +79,24 @@
    "status": "ok",
    "storeLabel": "1.6.401",
    "version": "1.6.401"
+  },
+  "897510341": {
+   "ageRating": "9+",
+   "artist": "Electronic Arts",
+   "build": "1.6.402",
+   "checkedAt": "2026-12-16T04:37:27Z",
+   "copyright": "© 2026 Electronic Arts Inc. All Rights Reserved.",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "16.0",
+   "minimumOsName": "iOS",
+   "releaseDate": "2026-12-15T00:00:00",
+   "releaseDateDisplay": "2026-12-15",
+   "size": 758679111,
+   "status": "ok",
+   "storeLabel": "1.6.402",
+   "version": "1.6.402"
   }
  }
 }
