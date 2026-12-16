@@ -2,14 +2,14 @@
  "appId": 1534708672,
  "arcade": true,
  "bundleId": "net.triband.what-the-speed",
- "latestExternalVersionId": "895569653",
+ "latestExternalVersionId": "897375497",
  "name": "WHAT THE CAR?",
  "schema": 1,
  "store": {
-  "date": "2026-12-02T22:45:19Z",
-  "version": "6.3.0"
+  "date": "2026-12-15T19:17:32Z",
+  "version": "6.3.1"
  },
- "updatedAt": "2026-12-04T04:37:48Z",
+ "updatedAt": "2026-12-16T04:37:05Z",
  "versions": {
   "838094784": {
    "ageRating": "4+",
@@ -933,6 +933,24 @@
    "status": "ok",
    "storeLabel": "6.3.0",
    "version": "6.3.0"
+  },
+  "897375497": {
+   "ageRating": "4+",
+   "artist": "Triband ApS",
+   "build": "20261207.11226",
+   "checkedAt": "2026-12-16T04:37:05Z",
+   "copyright": "© 2021 Triband ApS",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "15.0",
+   "minimumOsName": "iOS",
+   "releaseDate": "2026-12-15T00:00:00",
+   "releaseDateDisplay": "2026-12-15",
+   "size": 644032216,
+   "status": "ok",
+   "storeLabel": "6.3.1",
+   "version": "6.3.1"
   }
  }
 }
