@@ -2,14 +2,14 @@
  "appId": 1552127102,
  "arcade": true,
  "bundleId": "com.halfbrick.fruitninjaapplearcade",
- "latestExternalVersionId": "895776706",
+ "latestExternalVersionId": "896567812",
  "name": "Fruit Ninja Classic+",
  "schema": 1,
  "store": {
-  "date": "2026-11-30T19:37:03Z",
-  "version": "1.57.3"
+  "date": "2026-12-17T01:03:33Z",
+  "version": "1.57.5"
  },
- "updatedAt": "2026-12-04T04:36:24Z",
+ "updatedAt": "2026-12-17T08:03:09Z",
  "versions": {
   "840343543": {
    "ageRating": "4+",
@@ -1231,6 +1231,24 @@
    "status": "ok",
    "storeLabel": "1.57.3",
    "version": "1.57.3"
+  },
+  "896567812": {
+   "ageRating": "4+",
+   "artist": "Halfbrick Studios",
+   "build": "909490",
+   "checkedAt": "2026-12-17T08:03:09Z",
+   "copyright": "© 2011 Halfbrick Studios",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "13.0",
+   "minimumOsName": "iOS",
+   "releaseDate": "2026-12-17T00:00:00",
+   "releaseDateDisplay": "2026-12-17",
+   "size": 384054466,
+   "status": "ok",
+   "storeLabel": "1.57.5",
+   "version": "1.57.5"
   }
  }
 }
