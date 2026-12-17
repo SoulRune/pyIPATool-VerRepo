@@ -2,14 +2,14 @@
  "appId": 6754882272,
  "arcade": true,
  "bundleId": "com.zm.watersort.arcade",
- "latestExternalVersionId": "892202754",
+ "latestExternalVersionId": "896198580",
  "name": "Water Sort Puzzle: Get Color+",
  "schema": 1,
  "store": {
-  "date": "2026-10-23T19:43:30Z",
-  "version": "5.29.1"
+  "date": "2026-12-16T22:49:44Z",
+  "version": "5.30.0"
  },
- "updatedAt": "2026-12-04T04:34:39Z",
+ "updatedAt": "2026-12-17T08:02:34Z",
  "versions": {
   "879489950": {
    "ageRating": "9+",
@@ -77,6 +77,24 @@
    "status": "ok",
    "storeLabel": "5.29.1",
    "version": "5.29.1"
+  },
+  "896198580": {
+   "ageRating": "4+",
+   "artist": "Tripledot Studios",
+   "build": "4729",
+   "checkedAt": "2026-12-17T08:02:34Z",
+   "copyright": "© 2026, Tripledot Studios Limited",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "15.0",
+   "minimumOsName": "iOS",
+   "releaseDate": "2026-12-16T00:00:00",
+   "releaseDateDisplay": "2026-12-16",
+   "size": 266735121,
+   "status": "ok",
+   "storeLabel": "5.30.0",
+   "version": "5.30.0"
   }
  }
 }
