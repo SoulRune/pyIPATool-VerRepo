@@ -2,14 +2,14 @@
  "appId": 1553505132,
  "arcade": true,
  "bundleId": "com.SunblinkEntertainment.HelloKitty",
- "latestExternalVersionId": "896514126",
+ "latestExternalVersionId": "897216956",
  "name": "Hello Kitty Island Adventure",
  "schema": 1,
  "store": {
-  "date": "2026-12-03T15:18:07Z",
-  "version": "3.1.8"
+  "date": "2026-12-16T15:19:29Z",
+  "version": "3.2.0"
  },
- "updatedAt": "2026-12-06T17:03:49Z",
+ "updatedAt": "2026-12-17T08:02:04Z",
  "versions": {
   "840470728": {
    "ageRating": "4+",
@@ -1834,6 +1834,24 @@
    "status": "ok",
    "storeLabel": "3.1.8",
    "version": "3.1.8"
+  },
+  "897216956": {
+   "ageRating": "4+",
+   "artist": "Sunblink",
+   "build": "6327",
+   "checkedAt": "2026-12-17T08:02:04Z",
+   "copyright": "© 2026 Sunblink Entertainment LLC",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "15.0",
+   "minimumOsName": "iOS",
+   "releaseDate": "2026-12-16T00:00:00",
+   "releaseDateDisplay": "2026-12-16",
+   "size": 2704328931,
+   "status": "ok",
+   "storeLabel": "3.2.0",
+   "version": "3.2.0"
   }
  }
 }
