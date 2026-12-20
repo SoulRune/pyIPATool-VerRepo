@@ -2,14 +2,14 @@
  "appId": 1598096399,
  "arcade": true,
  "bundleId": "com.halfbrick.jetpackjoyride2",
- "latestExternalVersionId": "895112824",
+ "latestExternalVersionId": "896774715",
  "name": "Jetpack Joyride 2",
  "schema": 1,
  "store": {
-  "date": "2026-11-20T00:41:57Z",
-  "version": "5.7.10"
+  "date": "2026-12-17T17:29:07Z",
+  "version": "5.8.10"
  },
- "updatedAt": "2026-12-04T04:35:12Z",
+ "updatedAt": "2026-12-20T07:32:48Z",
  "versions": {
   "845675659": {
    "ageRating": "9+",
@@ -1353,6 +1353,24 @@
    "status": "ok",
    "storeLabel": "5.7.10",
    "version": "5.7.10"
+  },
+  "896774715": {
+   "ageRating": "9+",
+   "artist": "Halfbrick Studios",
+   "build": "5.8.10.7",
+   "checkedAt": "2026-12-20T07:32:48Z",
+   "copyright": "© 2026 Halfbrick Studios",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "15.0",
+   "minimumOsName": "iOS",
+   "releaseDate": "2026-12-17T00:00:00",
+   "releaseDateDisplay": "2026-12-17",
+   "size": 552592592,
+   "status": "ok",
+   "storeLabel": "5.8.10",
+   "version": "5.8.10"
   }
  }
 }
