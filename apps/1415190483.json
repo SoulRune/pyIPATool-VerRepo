@@ -2,14 +2,14 @@
  "appId": 1415190483,
  "arcade": true,
  "bundleId": "com.thelabelgames.golf",
- "latestExternalVersionId": "893441101",
+ "latestExternalVersionId": "896584262",
  "name": "WHAT THE GOLF?",
  "schema": 1,
  "store": {
-  "date": "2026-11-04T14:13:17Z",
-  "version": "20.5.34"
+  "date": "2026-12-18T18:30:05Z",
+  "version": "20.5.35"
  },
- "updatedAt": "2026-12-04T04:37:45Z",
+ "updatedAt": "2026-12-20T07:33:23Z",
  "versions": {
   "827959987": {
    "ageRating": "9+",
@@ -1317,6 +1317,24 @@
    "status": "ok",
    "storeLabel": "20.5.34",
    "version": "20.5.34"
+  },
+  "896584262": {
+   "ageRating": "9+",
+   "artist": "Team17 USA",
+   "build": "261201.11526",
+   "checkedAt": "2026-12-20T07:33:23Z",
+   "copyright": "© Triband 2019",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "13.0",
+   "minimumOsName": "iOS",
+   "releaseDate": "2026-12-18T00:00:00",
+   "releaseDateDisplay": "2026-12-18",
+   "size": 239340572,
+   "status": "ok",
+   "storeLabel": "20.5.35",
+   "version": "20.5.35"
   }
  }
 }
