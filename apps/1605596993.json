@@ -2,14 +2,14 @@
  "appId": 1605596993,
  "arcade": true,
  "bundleId": "com.coffeestainstudios.goatsimulator.arcade",
- "latestExternalVersionId": "893994117",
+ "latestExternalVersionId": "895630676",
  "name": "Goat Simulator+",
  "schema": 1,
  "store": {
-  "date": "2026-11-18T22:58:42Z",
-  "version": "1.18"
+  "date": "2026-12-17T18:52:43Z",
+  "version": "1.19"
  },
- "updatedAt": "2026-12-04T04:33:05Z",
+ "updatedAt": "2026-12-20T07:32:19Z",
  "versions": {
   "846677509": {
    "ageRating": "13+",
@@ -618,6 +618,24 @@
    "status": "ok",
    "storeLabel": "1.18",
    "version": "1.18"
+  },
+  "895630676": {
+   "ageRating": "13+",
+   "artist": "Coffee Stain Publishing",
+   "build": "520722",
+   "checkedAt": "2026-12-20T07:32:19Z",
+   "copyright": "© 2022, Coffee Stain Studios",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "13.0",
+   "minimumOsName": "iOS",
+   "releaseDate": "2026-12-17T00:00:00",
+   "releaseDateDisplay": "2026-12-17",
+   "size": 1719914519,
+   "status": "ok",
+   "storeLabel": "1.19",
+   "version": "1.19"
   }
  }
 }
