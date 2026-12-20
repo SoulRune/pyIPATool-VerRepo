@@ -2,14 +2,14 @@
  "appId": 6755496059,
  "arcade": true,
  "bundleId": "com.hypgames.arcadepool",
- "latestExternalVersionId": "892786384",
+ "latestExternalVersionId": "897208544",
  "name": "Ultimate Pool Battle+",
  "schema": 1,
  "store": {
-  "date": "2026-11-03T06:05:00Z",
-  "version": "1.2.1"
+  "date": "2026-12-20T03:40:46Z",
+  "version": "1.2.2"
  },
- "updatedAt": "2026-12-04T04:37:54Z",
+ "updatedAt": "2026-12-20T07:40:21Z",
  "versions": {
   "879914974": {
    "ageRating": "9+",
@@ -140,6 +140,24 @@
    "status": "ok",
    "storeLabel": "1.2.1",
    "version": "1.02.01"
+  },
+  "897208544": {
+   "ageRating": "9+",
+   "artist": "HypGames, Inc.",
+   "build": "778635",
+   "checkedAt": "2026-12-20T07:40:21Z",
+   "copyright": "© 2026 HypGames",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "15.0",
+   "minimumOsName": "iOS",
+   "releaseDate": "2026-12-20T00:00:00",
+   "releaseDateDisplay": "2026-12-20",
+   "size": 264255234,
+   "status": "ok",
+   "storeLabel": "1.2.2",
+   "version": "1.02.02"
   }
  }
 }
