@@ -2,14 +2,14 @@
  "appId": 6754853154,
  "arcade": true,
  "bundleId": "com.stateofplaygames.kami2arcade",
- "latestExternalVersionId": "895277479",
+ "latestExternalVersionId": "897884610",
  "name": "KAMI 2+",
  "schema": 1,
  "store": {
-  "date": "2026-11-17T18:49:43Z",
-  "version": "3.1.7"
+  "date": "2026-12-18T20:36:07Z",
+  "version": "3.1.8"
  },
- "updatedAt": "2026-12-04T04:38:37Z",
+ "updatedAt": "2026-12-20T07:33:36Z",
  "versions": {
   "879463766": {
    "ageRating": "4+",
@@ -61,6 +61,24 @@
    "status": "ok",
    "storeLabel": "3.1.7",
    "version": "3.1.7"
+  },
+  "897884610": {
+   "ageRating": "4+",
+   "artist": "State of Play Games",
+   "build": "0",
+   "checkedAt": "2026-12-20T07:33:36Z",
+   "copyright": "© State of Play Games Ltd",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "15.0",
+   "minimumOsName": "iOS",
+   "releaseDate": "2026-12-18T00:00:00",
+   "releaseDateDisplay": "2026-12-18",
+   "size": 206369320,
+   "status": "ok",
+   "storeLabel": "3.1.8",
+   "version": "3.1.8"
   }
  }
 }
