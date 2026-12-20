@@ -2,14 +2,14 @@
  "appId": 1551538909,
  "arcade": true,
  "bundleId": "com.kristanix.arcade.mahjongtitan",
- "latestExternalVersionId": "894306652",
+ "latestExternalVersionId": "897740954",
  "name": "Mahjong Titan+",
  "schema": 1,
  "store": {
-  "date": "2026-11-04T18:21:49Z",
-  "version": "3.0.2"
+  "date": "2026-12-18T19:59:19Z",
+  "version": "3.0.3"
  },
- "updatedAt": "2026-12-04T04:34:42Z",
+ "updatedAt": "2026-12-20T07:32:26Z",
  "versions": {
   "840284906": {
    "ageRating": "4+",
@@ -489,6 +489,24 @@
    "status": "ok",
    "storeLabel": "3.0.2",
    "version": "3.0.2"
+  },
+  "897740954": {
+   "ageRating": "4+",
+   "artist": "Kristanix AS",
+   "build": "144",
+   "checkedAt": "2026-12-20T07:32:26Z",
+   "copyright": "© 2026 Kristanix Games",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "15.0",
+   "minimumOsName": "iOS",
+   "releaseDate": "2026-12-18T00:00:00",
+   "releaseDateDisplay": "2026-12-18",
+   "size": 84841416,
+   "status": "ok",
+   "storeLabel": "3.0.3",
+   "version": "3.0.3"
   }
  }
 }
