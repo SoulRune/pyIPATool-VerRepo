@@ -2,14 +2,14 @@
  "appId": 6478975337,
  "arcade": true,
  "bundleId": "com.poncle.VampireSurvivors.AppleArcade",
- "latestExternalVersionId": "896774919",
+ "latestExternalVersionId": "898174418",
  "name": "Vampire Survivors+",
  "schema": 1,
  "store": {
-  "date": "2026-12-09T17:39:10Z",
-  "version": "1.17.121"
+  "date": "2026-12-18T20:35:36Z",
+  "version": "1.17.129"
  },
- "updatedAt": "2026-12-14T19:26:20Z",
+ "updatedAt": "2026-12-20T07:33:02Z",
  "versions": {
   "864259708": {
    "ageRating": "13+",
@@ -334,6 +334,24 @@
    "status": "ok",
    "storeLabel": "1.17.121",
    "version": "1.17.121"
+  },
+  "898174418": {
+   "ageRating": "13+",
+   "artist": "Poncle",
+   "build": "64959698",
+   "checkedAt": "2026-12-20T07:33:02Z",
+   "copyright": "© 2024 Vampire Survivors™ is a registered trademark of poncle. All rights reserved.",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "15.0",
+   "minimumOsName": "iOS",
+   "releaseDate": "2026-12-18T00:00:00",
+   "releaseDateDisplay": "2026-12-18",
+   "size": 817570399,
+   "status": "ok",
+   "storeLabel": "1.17.129",
+   "version": "1.17.129"
   }
  }
 }
