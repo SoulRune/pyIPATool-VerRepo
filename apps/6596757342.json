@@ -2,14 +2,14 @@
  "appId": 6596757342,
  "arcade": true,
  "bundleId": "com.featherweightgames.stampedearcade",
- "latestExternalVersionId": "893427196",
+ "latestExternalVersionId": "895636763",
  "name": "Rodeo Stampede+",
  "schema": 1,
  "store": {
-  "date": "2026-10-28T22:26:14Z",
-  "version": "1.8.0"
+  "date": "2026-12-17T19:07:15Z",
+  "version": "1.9.0"
  },
- "updatedAt": "2026-12-04T04:37:16Z",
+ "updatedAt": "2026-12-20T07:33:15Z",
  "versions": {
   "867903152": {
    "ageRating": "9+",
@@ -231,6 +231,24 @@
    "status": "ok",
    "storeLabel": "1.8.0",
    "version": "1.8.0"
+  },
+  "895636763": {
+   "ageRating": "9+",
+   "artist": "Featherweight Games Pty Limited",
+   "build": "128",
+   "checkedAt": "2026-12-20T07:33:15Z",
+   "copyright": "© 2024 Featherweight Games Pty Limited",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "13.0",
+   "minimumOsName": "iOS",
+   "releaseDate": "2026-12-17T00:00:00",
+   "releaseDateDisplay": "2026-12-17",
+   "size": 365555769,
+   "status": "ok",
+   "storeLabel": "1.9.0",
+   "version": "1.9.0"
   }
  }
 }
