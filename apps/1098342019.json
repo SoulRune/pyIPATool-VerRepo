@@ -9,28 +9,28 @@
   "date": "2026-12-17T02:55:25Z",
   "version": "2.3.1"
  },
- "updatedAt": "2026-12-17T08:01:23Z",
+ "updatedAt": "2026-12-20T07:31:56Z",
  "versions": {
   "816904780": {
-   "checkedAt": "2026-12-17T08:01:23Z",
+   "checkedAt": "2026-12-20T07:31:56Z",
    "error": "redownload request failed: unexpected response from Apple (downloaddispatch.itunes.apple.com: HTTP 403, text/xml)",
    "listedByApple": true,
    "status": "unknown"
   },
   "832252653": {
-   "checkedAt": "2026-12-17T08:01:21Z",
+   "checkedAt": "2026-12-20T07:31:54Z",
    "error": "redownload request failed: unexpected response from Apple (downloaddispatch.itunes.apple.com: HTTP 403, text/xml)",
    "listedByApple": true,
    "status": "unknown"
   },
   "832579834": {
-   "checkedAt": "2026-12-17T08:01:19Z",
+   "checkedAt": "2026-12-20T07:31:52Z",
    "error": "redownload request failed: unexpected response from Apple (downloaddispatch.itunes.apple.com: HTTP 403, text/xml)",
    "listedByApple": true,
    "status": "unknown"
   },
   "832667115": {
-   "checkedAt": "2026-12-17T08:01:17Z",
+   "checkedAt": "2026-12-20T07:31:51Z",
    "error": "redownload request failed: unexpected response from Apple (downloaddispatch.itunes.apple.com: HTTP 403, text/xml)",
    "listedByApple": true,
    "status": "unknown"
@@ -52,7 +52,7 @@
    "version": "1.0.6"
   },
   "832779426": {
-   "checkedAt": "2026-12-17T08:01:15Z",
+   "checkedAt": "2026-12-20T07:31:49Z",
    "error": "redownload request failed: unexpected response from Apple (downloaddispatch.itunes.apple.com: HTTP 403, text/xml)",
    "listedByApple": true,
    "status": "unknown"
