@@ -2,14 +2,14 @@
  "appId": 6477922353,
  "arcade": true,
  "bundleId": "com.perchang.perchang2",
- "latestExternalVersionId": "895637103",
+ "latestExternalVersionId": "897961172",
  "name": "Perchang World",
  "schema": 1,
  "store": {
-  "date": "2026-12-03T20:28:46Z",
-  "version": "1.13"
+  "date": "2026-12-22T18:50:53Z",
+  "version": "1.14"
  },
- "updatedAt": "2026-12-06T17:03:58Z",
+ "updatedAt": "2026-12-23T11:20:42Z",
  "versions": {
   "863779873": {
    "ageRating": "4+",
@@ -200,6 +200,24 @@
    "status": "ok",
    "storeLabel": "1.13",
    "version": "1.13"
+  },
+  "897961172": {
+   "ageRating": "4+",
+   "artist": "Perchang",
+   "build": "261216.967",
+   "checkedAt": "2026-12-23T11:20:42Z",
+   "copyright": "© 2026 Perchang Limited",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "16.0",
+   "minimumOsName": "iOS",
+   "releaseDate": "2026-12-22T00:00:00",
+   "releaseDateDisplay": "2026-12-22",
+   "size": 1287842170,
+   "status": "ok",
+   "storeLabel": "1.14",
+   "version": "1.14"
   }
  }
 }
