@@ -2,14 +2,14 @@
  "appId": 6478104159,
  "arcade": true,
  "bundleId": "com.landsharkgames.zenkoiproplus.ios",
- "latestExternalVersionId": "892329572",
+ "latestExternalVersionId": "896841770",
  "name": "Zen Koi Pro+",
  "schema": 1,
  "store": {
-  "date": "2026-10-05T05:28:45Z",
-  "version": "1.4.22"
+  "date": "2026-12-22T21:30:24Z",
+  "version": "1.4.23"
  },
- "updatedAt": "2026-12-04T04:32:50Z",
+ "updatedAt": "2026-12-23T11:20:11Z",
  "versions": {
   "863855053": {
    "ageRating": "4+",
@@ -300,6 +300,23 @@
    "status": "ok",
    "storeLabel": "1.4.22",
    "version": "1.4.22"
+  },
+  "896841770": {
+   "ageRating": "4+",
+   "artist": "LandShark Games Pte. Ltd.",
+   "build": "535",
+   "checkedAt": "2026-12-23T11:20:11Z",
+   "copyright": "© 2015-2026, LandShark Games Pte. Ltd.",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "15.0",
+   "minimumOsName": "iOS",
+   "releaseDateDisplay": "Unknown (2024-07-03)",
+   "size": 121307481,
+   "status": "ok",
+   "storeLabel": "1.4.23",
+   "version": "1.4.23"
   }
  }
 }
