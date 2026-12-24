@@ -2,14 +2,14 @@
  "appId": 6766824098,
  "arcade": true,
  "bundleId": "com.arcade.block.blast",
- "latestExternalVersionId": "897103878",
+ "latestExternalVersionId": "898646556",
  "name": "Block Blast!+",
  "schema": 1,
  "store": {
-  "date": "2026-12-16T22:50:45Z",
-  "version": "1.0.7"
+  "date": "2026-12-23T18:43:36Z",
+  "version": "1.0.8"
  },
- "updatedAt": "2026-12-17T08:01:38Z",
+ "updatedAt": "2026-12-24T11:06:51Z",
  "versions": {
   "885320699": {
    "ageRating": "4+",
@@ -161,6 +161,24 @@
    "status": "ok",
    "storeLabel": "1.0.7",
    "version": "1.0.7"
+  },
+  "898646556": {
+   "ageRating": "4+",
+   "artist": "Hungry Studio",
+   "build": "1081",
+   "checkedAt": "2026-12-24T11:06:51Z",
+   "copyright": "© 2022 Hungry Studio",
+   "details": 1,
+   "genre": "Games",
+   "listedByApple": true,
+   "minimumOs": "15.0",
+   "minimumOsName": "iOS",
+   "releaseDate": "2026-12-23T00:00:00",
+   "releaseDateDisplay": "2026-12-23",
+   "size": 271554465,
+   "status": "ok",
+   "storeLabel": "1.0.8",
+   "version": "1.0.8"
   }
  }
 }
